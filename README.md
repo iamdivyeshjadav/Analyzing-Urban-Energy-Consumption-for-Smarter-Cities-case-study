@@ -338,8 +338,8 @@ MIT License — Free to use, modify, and distribute with attribution.
 
 ### Divyesh Jadav
 
-[![GitHub](https://img.shields.io/badge/GitHub-yourhandle-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourhandle)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-profile/)
+[![GitHub](https://img.shields.io/badge/GitHub-iamdivyeshjadav-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iamdivyeshjadav)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iamdivyeshjadav/)
 
 > *"Every dashboard starts with a question — and ends with a better decision."*
 
