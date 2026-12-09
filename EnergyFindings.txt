@@ -1,0 +1,15 @@
+WattWatch - Energy Findings (SmartCityEnergy data, Jan-Dec 2024, 500 meters, 5 zones)
+
+1. Hotspot zones: North (2.87M kWh) and West (2.74M kWh) use the most energy; South uses the least (1.74M kWh). Action: prioritise North and West for demand-response programs and energy audits.
+
+2. West is the least reliable and least efficient zone: it has 456,222 outage minutes (36% of the city total) and 166 outage minutes per 1,000 kWh, about double the other zones (81-93). Action: inspect the West grid, transformers and feeders first.
+
+3. Industrial consumers use the most power: 46.9% of total energy from only ~12% of meters, followed by Commercial (32.3%) and Residential (20.8%). Action: target industrial users with off-peak tariffs and energy-efficiency incentives.
+
+4. Weekdays have higher peak demand than weekends: average peak 8.85 kWh vs 6.71 kWh (about 32% higher). Peak is flat Monday to Friday. Action: use time-of-use pricing on weekdays and plan maintenance on weekends.
+
+5. Seasonal pattern: consumption peaks in May-July (about 1.12-1.14M kWh/month) and is lowest in February (0.89M kWh). Action: prepare extra supply capacity before summer.
+
+6. Faulty meters: a small group of meters (for example M0433, M0110, M0387 in the top list) report a Faulty status on 220+ days of the year, and the worst ones also have the most outage minutes. Action: replace or recalibrate these meters, since faulty meters also distort billing.
+
+7. Estimated billing is Rs 103.2M for the year, and North and West generate 47% of it. Action: protect revenue by fixing faulty meters in these zones first.
